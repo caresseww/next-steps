@@ -42,13 +42,13 @@
     background: var(--bg);
     color: var(--ink);
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-    font-size: 15.5px;
+    font-size: 17px;
     line-height: 1.72;
     -webkit-font-smoothing: antialiased;
     padding-bottom: calc(36px + env(safe-area-inset-bottom));
   }
   html.has-js:not(.overview-mode) body {
-    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    padding-bottom: calc(100px + env(safe-area-inset-bottom));
   }
   html.no-js .js-only,
   html.no-js .bottom-nav,
@@ -72,14 +72,14 @@
   .topbar-inner {
     max-width: 600px;
     margin: 0 auto;
-    padding: 10px 16px 9px;
+    padding: 11px 14px 10px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
   }
   .brand-label {
-    font-size: 13.5px;
+    font-size: 15px;
     font-weight: 700;
     color: var(--brand);
     letter-spacing: 0.01em;
@@ -94,7 +94,7 @@
     flex-shrink: 0;
   }
   .page-counter {
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
@@ -104,9 +104,9 @@
     background: #FFFFFF;
     color: var(--brand);
     font-family: inherit;
-    font-size: 12.5px;
+    font-size: 14px;
     font-weight: 600;
-    padding: 5px 11px;
+    padding: 6px 12px;
     border-radius: 999px;
     cursor: pointer;
     transition: background 0.15s ease;
@@ -116,7 +116,7 @@
   .stepper {
     max-width: 600px;
     margin: 0 auto;
-    padding: 0 16px 10px;
+    padding: 0 14px 10px;
     display: grid;
     grid-template-columns: repeat(7, 1fr);
     gap: 6px;
@@ -137,16 +137,16 @@
   .stage {
     max-width: 600px;
     margin: 0 auto;
-    padding: 16px 16px 10px;
+    padding: 14px 14px 10px;
   }
 
   .deck-card {
     display: block;
     margin-bottom: 16px;
-    scroll-margin-top: 64px;
+    scroll-margin-top: 78px;
     background: var(--surface);
     border-radius: var(--radius-xl);
-    padding: 24px 20px 22px;
+    padding: 22px 17px 22px;
     box-shadow: var(--shadow-card);
     border: 1px solid rgba(20, 34, 43, 0.05);
   }
@@ -178,7 +178,7 @@
     border: none;
   }
   .cover-hero {
-    padding: 26px 22px 24px;
+    padding: 24px 17px 24px;
     color: #FFFFFF;
     background:
       radial-gradient(circle at 92% 10%, rgba(74, 186, 165, 0.28) 0%, rgba(21, 59, 75, 0) 48%),
@@ -194,9 +194,9 @@
   .hero-pill {
     display: inline-flex;
     align-items: center;
-    padding: 3px 11px;
+    padding: 4px 11px;
     border-radius: 999px;
-    font-size: 12px;
+    font-size: 13.5px;
     font-weight: 600;
     background: rgba(255, 255, 255, 0.14);
     border: 1px solid rgba(255, 255, 255, 0.20);
@@ -209,15 +209,14 @@
   }
   .cover-hero h1 {
     margin: 0 0 10px;
-    font-size: 23.5px;
+    font-size: 26px;
     line-height: 1.32;
     font-weight: 700;
-    letter-spacing: -0.02em;
-  }
+    letter-spacing: -0.02em; text-wrap: balance; }
   .cover-hero p {
     margin: 0 0 18px;
-    font-size: 14.8px;
-    line-height: 1.68;
+    font-size: 16.5px;
+    line-height: 1.7;
     color: rgba(255, 255, 255, 0.88);
   }
   .cover-kpis {
@@ -229,29 +228,29 @@
     background: rgba(255, 255, 255, 0.10);
     border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: 13px;
-    padding: 10px 8px;
+    padding: 10px 5px;
   }
-  .cover-kpi-k { font-size: 11px; color: rgba(255, 255, 255, 0.76); margin-bottom: 2px; }
-  .cover-kpi-v { font-size: 15.8px; font-weight: 700; color: #FFFFFF; line-height: 1.25; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .cover-kpi-s { font-size: 10.8px; color: rgba(255, 255, 255, 0.74); margin-top: 2px; line-height: 1.35; }
+  .cover-kpi-k { font-size: 13px; color: rgba(255, 255, 255, 0.76); margin-bottom: 2px; }
+  .cover-kpi-v { font-size: 17px; font-weight: 700; color: #FFFFFF; line-height: 1.25; font-variant-numeric: tabular-nums; white-space: normal; }
+  .cover-kpi-s { font-size: 13px; color: rgba(255, 255, 255, 0.74); margin-top: 2px; line-height: 1.4; }
   @media (min-width: 460px) {
-    .cover-kpi { padding: 11px 11px; }
-    .cover-kpi-v { font-size: 17.5px; }
+    .cover-kpi { padding: 12px 10px; }
+    .cover-kpi-v { font-size: 19px; }
   }
 
-  .cover-body { padding: 20px 22px 22px; }
+  .cover-body { padding: 20px 17px 22px; }
   .summary-statement {
     margin: 0 0 16px;
-    padding: 14px 15px;
+    padding: 15px 15px;
     background: var(--sage-soft);
     border-left: 3.5px solid var(--sage);
     border-radius: 12px;
-    font-size: 14.6px;
-    line-height: 1.72;
+    font-size: 17px;
+    line-height: 1.7;
     color: var(--ink);
   }
   .toc-label {
-    font-size: 12px;
+    font-size: 13.5px;
     font-weight: 700;
     letter-spacing: 0.06em;
     color: var(--muted);
@@ -266,28 +265,27 @@
     display: flex;
     align-items: center;
     gap: 9px;
-    padding: 10px 11px;
+    padding: 10px 10px;
     border-radius: 12px;
     border: 1px solid var(--line);
     background: var(--surface-sub);
     color: var(--ink);
     font-family: inherit;
-    font-size: 13.5px;
+    font-size: 15.5px;
     font-weight: 600;
     text-align: left;
     text-decoration: none;
     cursor: pointer;
-    transition: border-color 0.15s ease, background 0.15s ease;
-  }
+    transition: border-color 0.15s ease, background 0.15s ease; line-height: 1.45; }
   .toc-item:hover { border-color: var(--brand-mid); background: var(--brand-soft); }
   .toc-num {
     flex-shrink: 0;
-    width: 22px;
-    height: 22px;
+    width: 26px;
+    height: 26px;
     border-radius: 7px;
     background: var(--brand);
     color: #FFFFFF;
-    font-size: 11.5px;
+    font-size: 14px;
     font-weight: 700;
     display: inline-flex;
     align-items: center;
@@ -300,7 +298,7 @@
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    font-size: 12.2px;
+    font-size: 14px;
     font-weight: 700;
     color: var(--sage);
     letter-spacing: 0.04em;
@@ -309,24 +307,23 @@
   .kicker-num {
     background: var(--brand);
     color: #FFFFFF;
-    padding: 1px 7px;
+    padding: 2px 8px;
     border-radius: 6px;
-    font-size: 11.5px;
+    font-size: 13.5px;
     font-variant-numeric: tabular-nums;
   }
   .card-title {
     margin: 0 0 8px;
-    font-size: 21px;
+    font-size: 24px;
     line-height: 1.32;
     font-weight: 700;
     letter-spacing: -0.015em;
-    color: var(--ink);
-  }
+    color: var(--ink); text-wrap: balance; }
   .card-lead {
     margin: 0 0 16px;
-    font-size: 14.5px;
+    font-size: 16.5px;
     color: var(--ink-2);
-    line-height: 1.68;
+    line-height: 1.7;
   }
 
   /* Sub-blocks */
@@ -342,7 +339,7 @@
     background: var(--surface-sub);
     border: 1px solid var(--line);
     border-radius: var(--radius-md);
-    padding: 13px 14px;
+    padding: 14px 14px;
   }
   .adv-top {
     display: flex;
@@ -351,13 +348,13 @@
     gap: 6px;
     margin-bottom: 5px;
   }
-  .adv-title { font-size: 14.8px; font-weight: 700; color: var(--ink); }
+  .adv-title { font-size: 17px; font-weight: 700; color: var(--ink); text-wrap: balance; }
   .tag {
     display: inline-flex;
     align-items: center;
-    padding: 2px 8px;
+    padding: 3px 10px;
     border-radius: 999px;
-    font-size: 11.2px;
+    font-size: 13px;
     font-weight: 700;
     white-space: nowrap;
   }
@@ -366,40 +363,36 @@
   .tag.amber { background: var(--amber-soft); color: var(--amber); }
   .tag.red { background: var(--red-soft); color: var(--red); }
 
-  .adv-body { font-size: 13.8px; color: var(--ink-2); line-height: 1.64; }
+  .adv-body { font-size: 16.5px; color: var(--ink-2); line-height: 1.7; }
 
   /* Diagram Box */
   .fig-box {
     background: var(--surface-sub);
     border: 1px solid var(--line);
-    border-radius: var(--radius-lg);
-    padding: 14px 14px 12px;
-    margin-bottom: 14px;
-  }
+    border-radius: 0;
+    padding: 12px 10px 10px;
+    margin-bottom: 16px; margin-left: -17px; margin-right: -17px; margin-top: 4px; border-left: none; border-right: none; }
   .fig-head {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
     gap: 8px;
-    margin-bottom: 4px;
-  }
+    margin-bottom: 4px; padding: 0 9px; }
   .fig-title {
     margin: 0;
-    font-size: 14.2px;
+    font-size: 16.5px;
     font-weight: 700;
-    color: var(--ink);
-  }
+    color: var(--ink); text-wrap: balance; }
   .zoom-tag {
-    font-size: 11.2px;
+    font-size: 13px;
     color: var(--muted);
     white-space: nowrap;
   }
   .fig-sub {
-    margin: 0 0 10px;
-    font-size: 12.5px;
+    margin: 0 0 12px;
+    font-size: 14.5px;
     color: var(--muted);
-    line-height: 1.5;
-  }
+    line-height: 1.55; padding: 0 9px; }
   .fig-box svg {
     width: 100%;
     height: auto;
@@ -410,10 +403,9 @@
     margin: 10px 0 0;
     padding-top: 9px;
     border-top: 1px solid var(--line);
-    font-size: 12.8px;
+    font-size: 14.5px;
     color: var(--muted);
-    line-height: 1.6;
-  }
+    line-height: 1.6; padding: 8px 9px 0; }
 
   /* List Rows */
   .stack { display: flex; flex-direction: column; gap: 10px; }
@@ -421,7 +413,7 @@
     background: var(--surface-sub);
     border: 1px solid var(--line);
     border-radius: var(--radius-md);
-    padding: 13px 14px;
+    padding: 14px 14px;
   }
   .row-card.accent-sage { border-left: 3.5px solid var(--sage); }
   .row-card.accent-brand { border-left: 3.5px solid var(--brand); }
@@ -434,32 +426,32 @@
     gap: 8px;
     margin-bottom: 4px;
   }
-  .row-title { font-size: 14.8px; font-weight: 700; color: var(--ink); }
-  .row-desc { font-size: 13.9px; color: var(--ink-2); line-height: 1.66; }
+  .row-title { font-size: 17px; font-weight: 700; color: var(--ink); text-wrap: balance; }
+  .row-desc { font-size: 16.5px; color: var(--ink-2); line-height: 1.7; }
 
   /* Timeline Steps (Card 4) */
   .phase-list { display: flex; flex-direction: column; gap: 10px; }
   .phase-item {
     display: grid;
-    grid-template-columns: 34px 1fr;
+    grid-template-columns: 38px 1fr;
     gap: 11px;
     align-items: start;
     background: var(--surface-sub);
     border: 1px solid var(--line);
     border-radius: var(--radius-md);
-    padding: 13px 14px;
+    padding: 14px 14px;
   }
   .phase-item.done {
     background: var(--sage-soft);
     border-color: rgba(24, 110, 94, 0.22);
   }
   .phase-badge {
-    width: 34px;
-    height: 34px;
+    width: 38px;
+    height: 38px;
     border-radius: 10px;
     background: var(--brand);
     color: #FFFFFF;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 800;
     display: flex;
     align-items: center;
@@ -475,10 +467,10 @@
     flex-wrap: wrap;
     margin-bottom: 3px;
   }
-  .phase-name { font-size: 15px; font-weight: 700; color: var(--ink); }
-  .phase-time { font-size: 12px; font-weight: 700; color: var(--brand-mid); }
+  .phase-name { font-size: 17px; font-weight: 700; color: var(--ink); }
+  .phase-time { font-size: 14px; font-weight: 700; color: var(--brand-mid); }
   .phase-item.done .phase-time { color: var(--sage); }
-  .phase-text { font-size: 13.8px; color: var(--ink-2); line-height: 1.64; }
+  .phase-text { font-size: 16.5px; color: var(--ink-2); line-height: 1.7; }
 
   /* Safety Thresholds (Card 6) */
   .safety-panel {
@@ -486,26 +478,26 @@
     background: var(--red-soft);
     border: 1px solid rgba(180, 41, 52, 0.18);
     border-radius: var(--radius-lg);
-    padding: 14px 15px;
+    padding: 15px 15px;
   }
-  .safety-title { margin: 0 0 8px; font-size: 14.5px; font-weight: 700; color: var(--red); }
-  .safety-list { margin: 0; padding-left: 18px; font-size: 13.8px; color: var(--ink); line-height: 1.66; }
+  .safety-title { margin: 0 0 8px; font-size: 17px; font-weight: 700; color: var(--red); text-wrap: balance; }
+  .safety-list { margin: 0; padding-left: 24px; font-size: 16.5px; color: var(--ink); line-height: 1.7; }
   .safety-list li { margin-bottom: 6px; }
   .safety-list li:last-child { margin-bottom: 0; }
 
   /* Key Takeaway Footer */
   .takeaway {
     margin-top: 16px;
-    padding: 13px 15px;
+    padding: 14px 15px;
     border-radius: var(--radius-md);
     background: var(--brand);
     color: #FFFFFF;
-    font-size: 14.2px;
-    line-height: 1.68;
+    font-size: 16.5px;
+    line-height: 1.7;
   }
   .takeaway small {
     display: block;
-    font-size: 11px;
+    font-size: 12.5px;
     font-weight: 700;
     letter-spacing: 0.08em;
     color: #9EDAD0;
@@ -520,8 +512,8 @@
     color: #FFFFFF;
     background: linear-gradient(145deg, #133645 0%, #19685A 100%);
   }
-  .closing-banner h3 { margin: 0 0 6px; font-size: 15.5px; font-weight: 700; color: #B4ECE1; letter-spacing: 0.03em; }
-  .closing-banner p { margin: 0; font-size: 14.4px; line-height: 1.74; color: rgba(255, 255, 255, 0.94); }
+  .closing-banner h3 { margin: 0 0 6px; font-size: 17px; font-weight: 700; color: #B4ECE1; letter-spacing: 0.03em; text-wrap: balance; }
+  .closing-banner p { margin: 0; font-size: 16.5px; line-height: 1.7; color: rgba(255, 255, 255, 0.94); }
 
   /* Collapsible References */
   details.refs {
@@ -532,8 +524,8 @@
   }
   details.refs summary {
     list-style: none;
-    padding: 11px 14px;
-    font-size: 13.4px;
+    padding: 12px 14px;
+    font-size: 15.5px;
     font-weight: 700;
     color: var(--brand-mid);
     cursor: pointer;
@@ -542,13 +534,13 @@
     align-items: center;
   }
   details.refs summary::-webkit-details-marker { display: none; }
-  details.refs summary::after { content: "展开 +"; font-size: 12px; color: var(--muted); }
+  details.refs summary::after { content: "展开 +"; font-size: 13.5px; color: var(--muted); white-space: nowrap; margin-left: 10px; }
   details.refs[open] summary::after { content: "收起 −"; }
-  .refs-body { padding: 0 14px 13px; font-size: 12.4px; line-height: 1.62; color: var(--muted); }
+  .refs-body { padding: 0 14px 14px; font-size: 14px; line-height: 1.65; color: var(--muted); }
   .refs-body p { margin: 0 0 6px; }
   .refs-body p:last-child { margin-bottom: 0; }
 
-  .swipe-hint { text-align: center; margin-top: 10px; font-size: 12.2px; color: var(--muted); }
+  .swipe-hint { text-align: center; margin-top: 10px; font-size: 13.5px; color: var(--muted); }
 
   /* ================= Fixed Bottom Navigation ================= */
   .bottom-nav {
@@ -567,7 +559,7 @@
     max-width: 600px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1fr 1.35fr;
+    grid-template-columns: auto 1fr;
     gap: 10px;
   }
   .nav-btn {
@@ -575,13 +567,12 @@
     background: #FFFFFF;
     color: var(--ink);
     font-family: inherit;
-    font-size: 14.5px;
+    font-size: 16px;
     font-weight: 700;
-    padding: 11px 14px;
+    padding: 12px 12px;
     border-radius: 13px;
     cursor: pointer;
-    transition: all 0.16s ease;
-  }
+    transition: all 0.16s ease; text-wrap: balance; }
   .nav-btn.primary {
     background: var(--brand);
     border-color: var(--brand);
@@ -607,14 +598,14 @@
     align-items: center;
     padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
     color: #CFE0E8;
-    font-size: 13px;
+    font-size: 15px;
   }
   .figzoom-bar button {
     border: 1px solid rgba(255, 255, 255, 0.45);
     background: transparent;
     color: #FFFFFF;
     font-family: inherit;
-    font-size: 13.5px;
+    font-size: 15px;
     font-weight: 600;
     padding: 5px 14px;
     border-radius: 999px;
@@ -741,46 +732,36 @@
           <span class="zoom-tag">点击放大</span>
         </div>
         <div class="fig-sub">面对面正视视角（画面左侧为患者右侧胸壁，右侧为健侧与心脏位置）</div>
-        <svg viewBox="0 0 360 222" role="img" aria-label="右侧解剖定位与护心优势图">
-          <rect x="2" y="4" width="356" height="214" rx="12" fill="#FFFFFF" stroke="#E2E8EB" stroke-width="0.9"/>
-          <line x1="184" y1="18" x2="184" y2="188" stroke="#CBD5DC" stroke-width="1.1" stroke-dasharray="4,3"/>
-          <text x="184" y="15" text-anchor="middle" font-size="9" fill="#6A7C87">胸骨正中线</text>
-
-          <!-- Left Side (Healthy + Heart) -->
-          <ellipse cx="272" cy="116" rx="52" ry="52" fill="#F8FAFA" stroke="#CBD5DC" stroke-width="1"/>
-          <path d="M 248 84 C 237 69, 263 59, 272 77 C 281 59, 307 69, 296 84 C 288 97, 272 108, 272 108 C 272 108, 256 97, 248 84 Z"
+        <svg viewBox="0 0 360 230" role="img" aria-label="右侧解剖定位与护心优势图">
+<rect x="2" y="4" width="356" height="222" rx="12" fill="#FFFFFF" stroke="#E2E8EB" stroke-width="0.9"/>
+<line x1="184" y1="22" x2="184" y2="194" stroke="#CBD5DC" stroke-width="1.1" stroke-dasharray="4,3"/>
+<text x="184" y="16" text-anchor="middle" font-size="11" fill="#6A7C87">胸骨正中线</text>
+<ellipse cx="272" cy="126" rx="56" ry="56" fill="#F8FAFA" stroke="#CBD5DC" stroke-width="1"/>
+<path d="M 248 94 C 237 79, 263 69, 272 87 C 281 69, 307 79, 296 94 C 288 107, 272 118, 272 118 C 272 118, 256 107, 248 94 Z"
                 fill="#B42934" fill-opacity="0.11" stroke="#B42934" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2.5,2"/>
-          <text x="272" y="85" text-anchor="middle" font-size="9.5" font-weight="700" fill="#B42934">心脏位于左侧</text>
-          <text x="272" y="97" text-anchor="middle" font-size="8.2" fill="#6A7C87">右侧放疗受照剂量低</text>
-          <text x="272" y="182" text-anchor="middle" font-size="9.6" font-weight="700" fill="#186E5E">左侧（健侧 · 输液与置管侧）</text>
-
-          <!-- Right Side (Surgical Side) -->
-          <circle cx="106" cy="116" r="52" fill="#FFFFFF" stroke="#153B4B" stroke-width="1.4"/>
-          <line x1="106" y1="64" x2="106" y2="168" stroke="#E2E8EB" stroke-dasharray="3,2"/>
-          <line x1="54" y1="116" x2="158" y2="116" stroke="#E2E8EB" stroke-dasharray="3,2"/>
-          <g font-size="8.4" font-weight="600" fill="#6A7C87" text-anchor="middle">
-            <text x="106" y="59">12点(上)</text>
-            <text x="169" y="119" font-size="8">3点(内)</text>
-            <text x="106" y="182" fill="#153B4B" font-weight="700">右侧术区</text>
-            <text x="38" y="119">9点(外)</text>
-          </g>
-          <circle cx="106" cy="116" r="4.5" fill="#9BB0BC"/>
-
-          <!-- Lesion 2 o'clock + R0 green margin -->
-          <circle cx="129" cy="91" r="19" fill="#186E5E" fill-opacity="0.14" stroke="#186E5E" stroke-width="1.3" stroke-dasharray="3,2"/>
-          <ellipse cx="129" cy="91" rx="10" ry="7.8" fill="#153B4B"/>
-          <text x="129" y="94.2" text-anchor="middle" font-size="8.6" font-weight="700" fill="#FFFFFF">2点</text>
-
-          <!-- Axillary LN box -->
-          <rect x="12" y="20" width="96" height="36" rx="7" fill="#EDF4F7" stroke="#255D73" stroke-opacity="0.45"/>
-          <text x="60" y="34" text-anchor="middle" font-size="9" font-weight="700" fill="#153B4B">腋窝分期确切</text>
-          <text x="60" y="48" text-anchor="middle" font-size="8.2" fill="#3A4D59">清扫 34 枚 · 仅 3 枚</text>
-          <path d="M 118 86 Q 86 73 72 56" fill="none" stroke="#255D73" stroke-width="1.1" stroke-dasharray="2.5,2"/>
-
-          <!-- Bottom green bar -->
-          <rect x="12" y="191" width="336" height="20" rx="5" fill="#EAF5F2"/>
-          <text x="180" y="204.2" text-anchor="middle" font-size="9" font-weight="700" fill="#186E5E">绿色虚线圈：上、下、内、外、基底五个方向切缘全阴（完整切除）</text>
-        </svg>
+<text x="272" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#B42934">心脏位于左侧</text>
+<text x="272" y="108" text-anchor="middle" font-size="10.5" fill="#6A7C87">右侧放疗受照剂量低</text>
+<text x="272" y="195" text-anchor="middle" font-size="12" font-weight="700" fill="#186E5E">左侧（健侧 · 输液与置管侧）</text>
+<circle cx="106" cy="126" r="52" fill="#FFFFFF" stroke="#153B4B" stroke-width="1.4"/>
+<line x1="106" y1="74" x2="106" y2="178" stroke="#E2E8EB" stroke-dasharray="3,2"/>
+<line x1="54" y1="126" x2="158" y2="126" stroke="#E2E8EB" stroke-dasharray="3,2"/>
+<g font-size="10.5" font-weight="600" fill="#6A7C87" text-anchor="middle">
+<text x="106" y="69">12点(上)</text>
+<text x="154" y="141" text-anchor="end">3点(内)</text>
+<text x="106" y="190" fill="#153B4B" font-weight="700">右侧术区</text>
+<text x="28" y="130">9点(外)</text>
+</g>
+<circle cx="106" cy="126" r="4.5" fill="#9BB0BC"/>
+<circle cx="129" cy="101" r="19" fill="#186E5E" fill-opacity="0.14" stroke="#186E5E" stroke-width="1.3" stroke-dasharray="3,2"/>
+<ellipse cx="129" cy="101" rx="13" ry="10" fill="#153B4B"/>
+<text x="129" y="104.7" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">2点</text>
+<rect x="10" y="22" width="104" height="36" rx="7" fill="#EDF4F7" stroke="#255D73" stroke-opacity="0.45"/>
+<text x="62" y="36.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#153B4B">腋窝分期确切</text>
+<text x="62" y="53.5" text-anchor="middle" font-size="10.5" fill="#3A4D59">清扫 34 枚 · 仅 3 枚</text>
+<path d="M 116 88 Q 84 78 70 60" fill="none" stroke="#255D73" stroke-width="1.1" stroke-dasharray="2.5,2"/>
+<rect x="12" y="198" width="336" height="24" rx="5" fill="#EAF5F2"/>
+<text x="180" y="214" text-anchor="middle" font-size="10.5" font-weight="700" fill="#186E5E">绿色虚线圈：上、下、内、外、基底五个方向切缘全阴（完整切除）</text>
+</svg>
       </div>
 
       <div class="adv-grid">
@@ -855,53 +836,45 @@
           <span class="zoom-tag">点击放大</span>
         </div>
         <div class="fig-sub">前两组为真实世界及绝经前长随访总生存；后两组为最新 <span class="nw">CDK4/6</span> 抑制剂强化 III 期试验结果</div>
-        <svg viewBox="0 0 360 226" role="img" aria-label="激素受体阳性早期术后长期生存率与强化获益图">
-          <g stroke="#DCE4E7" stroke-width="0.7" stroke-dasharray="2.5,2.5">
-            <line x1="126" y1="14" x2="126" y2="196"/>
-            <line x1="172" y1="14" x2="172" y2="196"/>
-            <line x1="218" y1="14" x2="218" y2="196"/>
-            <line x1="264" y1="14" x2="264" y2="196"/>
-            <line x1="310" y1="14" x2="310" y2="196"/>
-          </g>
-          <g font-size="8.2" fill="#6A7C87" text-anchor="middle">
-            <text x="126" y="10">0%</text>
-            <text x="172" y="10">25%</text>
-            <text x="218" y="10">50%</text>
-            <text x="264" y="10">75%</text>
-            <text x="310" y="10">100%</text>
-          </g>
-
-          <!-- Row 1: SEER 21 -->
-          <text x="4" y="34" font-size="9.5" font-weight="700" fill="#14222B">SEER 21 人群统计</text>
-          <text x="4" y="46" font-size="8.1" fill="#6A7C87">淋巴结阳性 · 5年相对生存</text>
-          <rect x="126" y="25" width="184" height="18" rx="5" fill="#E8EEF0"/>
-          <rect x="126" y="25" width="167.6" height="18" rx="5" fill="#186E5E"/>
-          <text x="356" y="37.5" text-anchor="end" font-size="10.2" font-weight="800" fill="#186E5E">91.1%</text>
-
-          <!-- Row 2: SOFT/TEXT -->
-          <text x="4" y="79" font-size="9.5" font-weight="700" fill="#14222B">SOFT / TEXT 研究</text>
-          <text x="4" y="91" font-size="8.1" fill="#6A7C87">绝经前联合内分泌 · 12年总生存</text>
-          <rect x="126" y="70" width="184" height="18" rx="5" fill="#E8EEF0"/>
-          <rect x="126" y="70" width="165.8" height="18" rx="5" fill="#153B4B"/>
-          <text x="356" y="82.5" text-anchor="end" font-size="10.2" font-weight="800" fill="#153B4B">90.1%</text>
-
-          <!-- Row 3: monarchE -->
-          <text x="4" y="124" font-size="9.5" font-weight="700" fill="#14222B">monarchE 7年随访</text>
-          <text x="4" y="136" font-size="8.1" fill="#6A7C87">高危队列 · 阿贝西利2年总生存</text>
-          <rect x="126" y="115" width="184" height="18" rx="5" fill="#E8EEF0"/>
-          <rect x="126" y="115" width="159.7" height="18" rx="5" fill="#255D73"/>
-          <text x="356" y="127.5" text-anchor="end" font-size="10.2" font-weight="800" fill="#255D73">86.8%</text>
-          <rect x="126" y="137" width="230" height="16" rx="4" fill="#EAF5F2"/>
-          <text x="241" y="148" text-anchor="middle" font-size="8.2" font-weight="700" fill="#186E5E">7年无复发生存再提高 +6.5%（70.9%→77.4%）</text>
-
-          <!-- Row 4: NATALEE -->
-          <text x="4" y="174" font-size="9.5" font-weight="700" fill="#14222B">NATALEE 6年随访</text>
-          <text x="4" y="186" font-size="8.1" fill="#6A7C87">II–III期 · 瑞波西利3年强化</text>
-          <rect x="126" y="167" width="230" height="24" rx="6" fill="#EDF4F7" stroke="#255D73" stroke-opacity="0.3"/>
-          <text x="241" y="182" text-anchor="middle" font-size="8.6" font-weight="700" fill="#153B4B">6年无复发再提 +5.3% · 总生存再提 +2.1%</text>
-
-          <text x="4" y="216" font-size="7.8" fill="#6A7C87">注：monarchE 入组约六成为 ≥4 枚淋巴结转移，整体基线负荷重于本例（3 枚）。</text>
-        </svg>
+        <svg viewBox="0 0 360 278" role="img" aria-label="激素受体阳性早期术后长期生存率与强化获益图">
+<g stroke="#DCE4E7" stroke-width="0.7" stroke-dasharray="2.5,2.5">
+<line x1="148" y1="17" x2="148" y2="246"/>
+<line x1="188" y1="17" x2="188" y2="246"/>
+<line x1="228" y1="17" x2="228" y2="246"/>
+<line x1="268" y1="17" x2="268" y2="246"/>
+<line x1="308" y1="17" x2="308" y2="246"/>
+</g>
+<g font-size="10" fill="#6A7C87" text-anchor="middle">
+<text x="148" y="11">0%</text>
+<text x="188" y="11">25%</text>
+<text x="228" y="11">50%</text>
+<text x="268" y="11">75%</text>
+<text x="308" y="11">100%</text>
+</g>
+<text x="4" y="36" font-size="11.5" font-weight="700" fill="#14222B">SEER 21 人群统计</text>
+<text x="4" y="50" font-size="10" fill="#6A7C87">淋巴结阳性 · 5年相对生存</text>
+<rect x="148" y="31" width="160" height="22" rx="5" fill="#E8EEF0"/>
+<rect x="148" y="31" width="145.8" height="22" rx="5" fill="#186E5E"/>
+<text x="358" y="47.5" text-anchor="end" font-size="13" font-weight="800" fill="#186E5E">91.1%</text>
+<text x="4" y="81" font-size="11.5" font-weight="700" fill="#14222B">SOFT / TEXT 研究</text>
+<text x="4" y="95" font-size="10" fill="#6A7C87">绝经前联合内分泌 · 12年总生存</text>
+<rect x="148" y="76" width="160" height="22" rx="5" fill="#E8EEF0"/>
+<rect x="148" y="76" width="144.2" height="22" rx="5" fill="#153B4B"/>
+<text x="358" y="92.5" text-anchor="end" font-size="13" font-weight="800" fill="#153B4B">90.1%</text>
+<text x="4" y="126" font-size="11.5" font-weight="700" fill="#14222B">monarchE 7年随访</text>
+<text x="4" y="140" font-size="10" fill="#6A7C87">高危队列 · 阿贝西利2年总生存</text>
+<rect x="148" y="121" width="160" height="22" rx="5" fill="#E8EEF0"/>
+<rect x="148" y="121" width="138.9" height="22" rx="5" fill="#255D73"/>
+<text x="358" y="137.5" text-anchor="end" font-size="13" font-weight="800" fill="#255D73">86.8%</text>
+<rect x="100" y="149" width="256" height="26" rx="4" fill="#EAF5F2"/>
+<text x="228" y="166" text-anchor="middle" font-size="10.5" font-weight="700" fill="#186E5E">7年无复发生存再提高 +6.5%（70.9%→77.4%）</text>
+<text x="4" y="194" font-size="11.5" font-weight="700" fill="#14222B">NATALEE 6年随访</text>
+<text x="4" y="208" font-size="10" fill="#6A7C87">II–III期 · 瑞波西利3年强化</text>
+<rect x="100" y="216" width="256" height="28" rx="6" fill="#EDF4F7" stroke="#255D73" stroke-opacity="0.3"/>
+<text x="228" y="234.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#153B4B">6年无复发再提 +5.3% · 总生存再提 +2.1%</text>
+<text x="4" y="258" font-size="10" fill="#6A7C87">注：monarchE 入组约六成为 ≥4 枚淋巴结转移，</text>
+<text x="4" y="272" font-size="10" fill="#6A7C87">整体基线负荷重于本例（3 枚）。</text>
+</svg>
         <div class="fig-note">
           <strong>数据解读：</strong>SEER 基线包含未接受现代靶向强化的患者；本例在手术基础上依次叠加了辅助化疗、放疗、OFS + AI 与 <span class="nw">CDK4/6</span> 抑制剂四重标准治疗，多项获益逐层叠加。
         </div>
@@ -933,23 +906,20 @@
           <div class="fig-title">四阶段治疗时间跨度示意</div>
           <span class="zoom-tag">点击放大</span>
         </div>
-        <svg viewBox="0 0 360 76" role="img" aria-label="四阶段治疗时间跨度示意">
-          <rect x="4" y="16" width="54" height="24" rx="6" fill="#186E5E"/>
-          <text x="31" y="31.5" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF">手术 ✓</text>
-
-          <rect x="64" y="16" width="96" height="24" rx="6" fill="#153B4B"/>
-          <text x="112" y="31.5" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF">化疗 4–6个月</text>
-
-          <rect x="166" y="16" width="56" height="24" rx="6" fill="#255D73"/>
-          <text x="194" y="31.5" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF">放疗 5–6周</text>
-
-          <rect x="228" y="16" width="128" height="24" rx="6" fill="#EAF5F2" stroke="#186E5E" stroke-width="1"/>
-          <text x="292" y="31.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#186E5E">长期居家口服维持（5–10年）</text>
-
-          <path d="M 65 48 L 65 54 L 221 54 L 221 48" fill="none" stroke="#153B4B" stroke-width="1.2"/>
-          <text x="143" y="68" text-anchor="middle" font-size="8.6" font-weight="700" fill="#153B4B">↑ 集中往返医院阶段（约大半年）</text>
-          <text x="292" y="68" text-anchor="middle" font-size="8.4" fill="#186E5E">回归正常生活与工作</text>
-        </svg>
+        <svg viewBox="0 0 360 78" role="img" aria-label="四阶段治疗时间跨度示意">
+<rect x="4" y="12" width="52" height="30" rx="6" fill="#186E5E"/>
+<text x="30" y="31.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">手术 ✓</text>
+<rect x="62" y="12" width="82" height="30" rx="6" fill="#153B4B"/>
+<text x="103" y="31.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">化疗 4–6个月</text>
+<rect x="150" y="12" width="70" height="30" rx="6" fill="#255D73"/>
+<text x="185" y="31.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">放疗 5–6周</text>
+<rect x="228" y="8" width="126" height="38" rx="6" fill="#EAF5F2" stroke="#186E5E" stroke-width="1"/>
+<text x="291" y="23" text-anchor="middle" font-size="10.5" font-weight="700" fill="#186E5E">长期居家口服维持</text>
+<text x="291" y="37" text-anchor="middle" font-size="10.5" font-weight="700" fill="#186E5E">（5–10年）</text>
+<path d="M 62 50 L 62 56 L 220 56 L 220 50" fill="none" stroke="#153B4B" stroke-width="1.2"/>
+<text x="141" y="72" text-anchor="middle" font-size="10.5" font-weight="700" fill="#153B4B">↑ 集中往返医院阶段（约大半年）</text>
+<text x="291" y="72" text-anchor="middle" font-size="10.5" fill="#186E5E">回归正常生活与工作</text>
+</svg>
       </div>
 
       <div class="phase-list">
@@ -1018,35 +988,29 @@
           <span class="zoom-tag">点击放大</span>
         </div>
         <div class="fig-sub">规范预防替代“硬扛”，大幅降低恶心与手脚麻木发生率</div>
-        <svg viewBox="0 0 360 156" role="img" aria-label="现代支持治疗改善恶心与神经病变数据图">
-          <text x="4" y="16" font-size="9.5" font-weight="700" fill="#14222B">1. 现代四联止吐预防（加用奥氮平 · NEJM 临床研究）</text>
-          <text x="4" y="28" font-size="8.2" fill="#6A7C87">化疗头 24 小时“完全无恶心”比例（越高越好）</text>
-
-          <text x="4" y="47" font-size="8.5" fill="#6A7C87">传统三联</text>
-          <rect x="64" y="37" width="186" height="14" rx="4" fill="#E8EEF0"/>
-          <rect x="64" y="37" width="83.7" height="14" rx="4" fill="#9BB0BC"/>
-          <text x="258" y="47.5" font-size="9.2" font-weight="700" fill="#3A4D59">45%</text>
-
-          <text x="4" y="67" font-size="8.5" font-weight="700" fill="#186E5E">现代四联</text>
-          <rect x="64" y="57" width="186" height="14" rx="4" fill="#E8EEF0"/>
-          <rect x="64" y="57" width="137.6" height="14" rx="4" fill="#186E5E"/>
-          <text x="258" y="67.5" font-size="9.2" font-weight="800" fill="#186E5E">74% · 显著提升</text>
-
-          <line x1="4" y1="84" x2="356" y2="84" stroke="#DCE4E7" stroke-width="0.8"/>
-
-          <text x="4" y="101" font-size="9.5" font-weight="700" fill="#14222B">2. 紫杉类输注手足冰敷保护（JAMA 肿瘤学 2025 研究）</text>
-          <text x="4" y="113" font-size="8.2" fill="#6A7C87">明显手脚麻木的发生率（越低越好）</text>
-
-          <text x="4" y="131" font-size="8.5" fill="#6A7C87">常规对照</text>
-          <rect x="64" y="121" width="186" height="14" rx="4" fill="#E8EEF0"/>
-          <rect x="64" y="121" width="93" height="14" rx="4" fill="#9BB0BC"/>
-          <text x="258" y="131.5" font-size="9.2" font-weight="700" fill="#3A4D59">50%</text>
-
-          <text x="4" y="151" font-size="8.5" font-weight="700" fill="#153B4B">冰敷保护</text>
-          <rect x="64" y="141" width="186" height="14" rx="4" fill="#E8EEF0"/>
-          <rect x="64" y="141" width="53.9" height="14" rx="4" fill="#153B4B"/>
-          <text x="258" y="151.5" font-size="9.2" font-weight="800" fill="#153B4B">29% · 近乎减半</text>
-        </svg>
+        <svg viewBox="0 0 360 188" role="img" aria-label="现代支持治疗改善恶心与神经病变数据图">
+<text x="4" y="16" font-size="11.5" font-weight="700" fill="#14222B">1. 现代四联止吐预防（加用奥氮平 · NEJM 临床研究）</text>
+<text x="4" y="30" font-size="10" fill="#6A7C87">化疗头 24 小时“完全无恶心”比例（越高越好）</text>
+<text x="4" y="53.5" font-size="10.5" fill="#6A7C87">传统三联</text>
+<rect x="58" y="40" width="190" height="18" rx="4" fill="#E8EEF0"/>
+<rect x="58" y="40" width="85.5" height="18" rx="4" fill="#9BB0BC"/>
+<text x="256" y="53.5" font-size="11.5" font-weight="700" fill="#3A4D59">45%</text>
+<text x="4" y="79.5" font-size="10.5" font-weight="700" fill="#186E5E">现代四联</text>
+<rect x="58" y="66" width="190" height="18" rx="4" fill="#E8EEF0"/>
+<rect x="58" y="66" width="140.6" height="18" rx="4" fill="#186E5E"/>
+<text x="256" y="79.5" font-size="11.5" font-weight="800" fill="#186E5E">74% · 显著提升</text>
+<line x1="4" y1="96" x2="356" y2="96" stroke="#DCE4E7" stroke-width="0.8"/>
+<text x="4" y="114" font-size="11.5" font-weight="700" fill="#14222B">2. 紫杉类输注手足冰敷保护（JAMA 肿瘤学 2025 研究）</text>
+<text x="4" y="128" font-size="10" fill="#6A7C87">明显手脚麻木的发生率（越低越好）</text>
+<text x="4" y="151.5" font-size="10.5" fill="#6A7C87">常规对照</text>
+<rect x="58" y="138" width="190" height="18" rx="4" fill="#E8EEF0"/>
+<rect x="58" y="138" width="95" height="18" rx="4" fill="#9BB0BC"/>
+<text x="256" y="151.5" font-size="11.5" font-weight="700" fill="#3A4D59">50%</text>
+<text x="4" y="177.5" font-size="10.5" font-weight="700" fill="#153B4B">冰敷保护</text>
+<rect x="58" y="164" width="190" height="18" rx="4" fill="#E8EEF0"/>
+<rect x="58" y="164" width="55.1" height="18" rx="4" fill="#153B4B"/>
+<text x="256" y="177.5" font-size="11.5" font-weight="800" fill="#153B4B">29% · 近乎减半</text>
+</svg>
       </div>
 
       <div class="fig-box">
@@ -1055,42 +1019,38 @@
           <span class="zoom-tag">点击放大</span>
         </div>
         <div class="fig-sub">若为 21 天方案，恢复窗口更宽裕；后半周期体力与食欲明显回升</div>
-        <svg viewBox="0 0 360 148" role="img" aria-label="单周期化疗节律与预防升白曲线图">
-          <rect x="30" y="20" width="82" height="92" fill="#EDF4F7" fill-opacity="0.78"/>
-          <rect x="112" y="20" width="132" height="92" fill="#FCF5E9" fill-opacity="0.82"/>
-          <rect x="244" y="20" width="108" height="92" fill="#EAF5F2" fill-opacity="0.82"/>
-
-          <text x="71" y="13" text-anchor="middle" font-size="8.8" font-weight="700" fill="#153B4B">D1–D4 止吐水化</text>
-          <text x="178" y="13" text-anchor="middle" font-size="8.8" font-weight="700" fill="#9E5E14">D5–D10 测温防护</text>
-          <text x="298" y="13" text-anchor="middle" font-size="8.8" font-weight="700" fill="#186E5E">D11–D14 体力回升</text>
-
-          <g font-size="8.2" fill="#6A7C87" text-anchor="end">
-            <text x="26" y="42">平稳</text>
-            <text x="26" y="72">偏低</text>
-            <text x="26" y="102">低谷</text>
-          </g>
-          <g stroke="#CBD5DC" stroke-width="0.6" stroke-dasharray="2.5,2.5">
-            <line x1="30" y1="39" x2="352" y2="39"/>
-            <line x1="30" y1="69" x2="352" y2="69"/>
-            <line x1="30" y1="99" x2="352" y2="99"/>
-          </g>
-
-          <!-- Dashed baseline without G-CSF -->
-          <path d="M 36 40 C 85 40, 128 102, 180 104 C 232 104, 272 68, 344 46" fill="none" stroke="#9BB0BC" stroke-width="1.5" stroke-dasharray="3.5,2.5"/>
-          <!-- Solid curve with G-CSF support -->
-          <path d="M 36 40 C 66 32, 92 36, 126 58 C 156 76, 182 78, 212 64 C 248 48, 290 40, 344 40" fill="none" stroke="#153B4B" stroke-width="2.5"/>
-
-          <text x="296" y="34" text-anchor="middle" font-size="8.4" font-weight="700" fill="#153B4B">升白针稳态曲线</text>
-          <text x="178" y="108" text-anchor="middle" font-size="7.8" fill="#6A7C87">未预防时的低谷参考（虚线）</text>
-
-          <g font-size="8.8" font-weight="600" fill="#3A4D59" text-anchor="middle">
-            <text x="36" y="128">D1</text><text x="36" y="140" font-size="7.8" fill="#6A7C87">给药</text>
-            <text x="112" y="128">D5</text>
-            <text x="178" y="128">D8</text><text x="178" y="140" font-size="7.8" fill="#9E5E14">早晚测温/熟食</text>
-            <text x="244" y="128">D11</text>
-            <text x="338" y="128">D14</text><text x="338" y="140" font-size="7.8" fill="#186E5E">恢复期</text>
-          </g>
-        </svg>
+        <svg viewBox="0 0 360 156" role="img" aria-label="单周期化疗节律与预防升白曲线图">
+<rect x="30" y="20" width="82" height="92" fill="#EDF4F7" fill-opacity="0.78"/>
+<rect x="112" y="20" width="132" height="92" fill="#FCF5E9" fill-opacity="0.82"/>
+<rect x="244" y="20" width="108" height="92" fill="#EAF5F2" fill-opacity="0.82"/>
+<text x="71" y="14" text-anchor="middle" font-size="11.5" font-weight="700" fill="#153B4B">D1–D4 止吐水化</text>
+<text x="178" y="14" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9E5E14">D5–D10 测温防护</text>
+<text x="300" y="14" text-anchor="middle" font-size="11.5" font-weight="700" fill="#186E5E">D11–D14 体力回升</text>
+<g font-size="10" fill="#6A7C87" text-anchor="end">
+<text x="26" y="42.5">平稳</text>
+<text x="26" y="72.5">偏低</text>
+<text x="26" y="102.5">低谷</text>
+</g>
+<g stroke="#CBD5DC" stroke-width="0.6" stroke-dasharray="2.5,2.5">
+<line x1="30" y1="39" x2="352" y2="39"/>
+<line x1="30" y1="69" x2="352" y2="69"/>
+<line x1="30" y1="99" x2="352" y2="99"/>
+</g>
+<path d="M 36 40 C 85 40, 128 102, 180 104 C 232 104, 272 68, 344 46" fill="none" stroke="#9BB0BC" stroke-width="1.5" stroke-dasharray="3.5,2.5"/>
+<path d="M 36 40 C 66 32, 92 36, 126 58 C 156 76, 182 78, 212 64 C 248 48, 290 40, 344 40" fill="none" stroke="#153B4B" stroke-width="2.5"/>
+<text x="296" y="34" text-anchor="middle" font-size="10.5" font-weight="700" fill="#153B4B">升白针稳态曲线</text>
+<text x="178" y="122" text-anchor="middle" font-size="10" fill="#6A7C87">未预防时的低谷参考（虚线）</text>
+<g font-size="10.5" font-weight="600" fill="#3A4D59" text-anchor="middle">
+<text x="36" y="138">D1</text>
+<text x="36" y="150" font-size="9.5" fill="#6A7C87">给药</text>
+<text x="112" y="138">D5</text>
+<text x="178" y="138">D8</text>
+<text x="178" y="150" font-size="9.5" fill="#9E5E14">早晚测温/熟食</text>
+<text x="244" y="138">D11</text>
+<text x="338" y="138">D14</text>
+<text x="338" y="150" font-size="9.5" fill="#186E5E">恢复期</text>
+</g>
+</svg>
       </div>
 
       <div class="row-card">
@@ -1122,44 +1082,38 @@
           <div class="fig-title">每日营养目标与日常饮食红绿灯</div>
           <span class="zoom-tag">点击放大</span>
         </div>
-        <svg viewBox="0 0 360 194" role="img" aria-label="营养蛋白目标与饮食红绿灯图">
-          <!-- Top KPI boxes -->
-          <rect x="4" y="4" width="172" height="54" rx="9" fill="#EDF4F7" stroke="#255D73" stroke-opacity="0.35"/>
-          <text x="14" y="20" font-size="9.2" font-weight="700" fill="#153B4B">每日优质蛋白参考目标</text>
-          <text x="14" y="39" font-size="15.5" font-weight="800" fill="#153B4B">1.0–1.5 g/kg</text>
-          <text x="14" y="52" font-size="8.2" fill="#3A4D59">如 60kg 每日约 70–90g</text>
-
-          <rect x="184" y="4" width="172" height="54" rx="9" fill="#EAF5F2" stroke="#186E5E" stroke-opacity="0.35"/>
-          <text x="194" y="20" font-size="9.2" font-weight="700" fill="#186E5E">长期体重与运动目标</text>
-          <text x="194" y="39" font-size="15.5" font-weight="800" fill="#186E5E">BMI 18.5–23.9</text>
-          <text x="194" y="52" font-size="8.2" fill="#3A4D59">每周中等强度运动 ≥150 分钟</text>
-
-          <!-- Green Light -->
-          <rect x="4" y="66" width="172" height="122" rx="9" fill="#FFFFFF" stroke="#186E5E" stroke-width="1.1"/>
-          <rect x="4" y="66" width="172" height="24" rx="9" fill="#186E5E"/>
-          <text x="90" y="81.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">绿灯：放心正常食用</text>
-          <g font-size="8.6" fill="#3A4D59">
-            <text x="13" y="106" font-weight="700" fill="#14222B">• 优质动物蛋白（无须忌“发物”）</text>
-            <text x="20" y="119">鸡蛋、低脂奶/酸奶、鱼虾、瘦肉</text>
-            <text x="13" y="137" font-weight="700" fill="#186E5E">• 天然大豆制品（研究证实安全）</text>
-            <text x="20" y="150">豆腐、豆浆、豆干等可正常食用</text>
-            <text x="13" y="168" font-weight="700" fill="#14222B">• 均衡果蔬与全谷物</text>
-            <text x="20" y="181">熟食现做、充足饮水 1500–2000mL</text>
-          </g>
-
-          <!-- Red Light -->
-          <rect x="184" y="66" width="172" height="122" rx="9" fill="#FFFFFF" stroke="#B42934" stroke-width="1.1"/>
-          <rect x="184" y="66" width="172" height="24" rx="9" fill="#B42934"/>
-          <text x="270" y="81.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#FFFFFF">红灯：需要明确避开</text>
-          <g font-size="8.6" fill="#3A4D59">
-            <text x="193" y="106" font-weight="700" fill="#B42934">• 后续靶向药期间禁用</text>
-            <text x="200" y="119">西柚（葡萄柚）、苦橙、圣约翰草</text>
-            <text x="193" y="137" font-weight="700" fill="#B42934">• 戒酒与外源激素类补品</text>
-            <text x="200" y="150">酒类、蜂王浆、雪蛤、异黄酮片</text>
-            <text x="193" y="168" font-weight="700" fill="#14222B">• 白细胞低谷期避开生冷食物</text>
-            <text x="200" y="181">刺身、生腌、溏心蛋、隔夜剩菜</text>
-          </g>
-        </svg>
+        <svg viewBox="0 0 360 376" role="img" aria-label="营养蛋白目标与饮食红绿灯图">
+<rect x="4" y="4" width="172" height="60" rx="9" fill="#EDF4F7" stroke="#255D73" stroke-opacity="0.35"/>
+<text x="14" y="21" font-size="11" font-weight="700" fill="#153B4B">每日优质蛋白参考目标</text>
+<text x="14" y="41" font-size="18" font-weight="800" fill="#153B4B">1.0–1.5 g/kg</text>
+<text x="14" y="55" font-size="10" fill="#3A4D59">如 60kg 每日约 70–90g</text>
+<rect x="184" y="4" width="172" height="60" rx="9" fill="#EAF5F2" stroke="#186E5E" stroke-opacity="0.35"/>
+<text x="194" y="21" font-size="11" font-weight="700" fill="#186E5E">长期体重与运动目标</text>
+<text x="194" y="41" font-size="18" font-weight="800" fill="#186E5E">BMI 18.5–23.9</text>
+<text x="194" y="55" font-size="10" fill="#3A4D59">每周中等强度运动 ≥150 分钟</text>
+<rect x="4" y="72" width="352" height="146" rx="9" fill="#FFFFFF" stroke="#186E5E" stroke-width="1.1"/>
+<rect x="4" y="72" width="352" height="28" rx="9" fill="#186E5E"/>
+<text x="180" y="91.5" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">绿灯：放心正常食用</text>
+<g font-size="11.5" fill="#3A4D59">
+<text x="14" y="118" font-weight="700" fill="#14222B">• 优质动物蛋白（无须忌“发物”）</text>
+<text x="22" y="136">鸡蛋、低脂奶/酸奶、鱼虾、瘦肉</text>
+<text x="14" y="156" font-weight="700" fill="#186E5E">• 天然大豆制品（研究证实安全）</text>
+<text x="22" y="174">豆腐、豆浆、豆干等可正常食用</text>
+<text x="14" y="194" font-weight="700" fill="#14222B">• 均衡果蔬与全谷物</text>
+<text x="22" y="212">熟食现做、充足饮水 1500–2000mL</text>
+</g>
+<rect x="4" y="226" width="352" height="146" rx="9" fill="#FFFFFF" stroke="#B42934" stroke-width="1.1"/>
+<rect x="4" y="226" width="352" height="28" rx="9" fill="#B42934"/>
+<text x="180" y="245.5" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">红灯：需要明确避开</text>
+<g font-size="11.5" fill="#3A4D59">
+<text x="14" y="272" font-weight="700" fill="#B42934">• 后续靶向药期间禁用</text>
+<text x="22" y="290">西柚（葡萄柚）、苦橙、圣约翰草</text>
+<text x="14" y="310" font-weight="700" fill="#B42934">• 戒酒与外源激素类补品</text>
+<text x="22" y="328">酒类、蜂王浆、雪蛤、异黄酮片</text>
+<text x="14" y="348" font-weight="700" fill="#14222B">• 白细胞低谷期避开生冷食物</text>
+<text x="22" y="366">刺身、生腌、溏心蛋、隔夜剩菜</text>
+</g>
+</svg>
       </div>
 
       <div class="stack">
@@ -1298,13 +1252,13 @@
       var overview = false;
 
       var nextLabels = [
-        '开始阅读 →',
-        '下一页：循证数据 →',
-        '下一页：治疗节奏 →',
-        '下一页：现代支持 →',
-        '下一页：居家准则 →',
-        '下一页：长期管理 →',
-        '回到首页 ↺'
+        '开始阅读 →',
+        '下一页：循证数据 →',
+        '下一页：治疗节奏 →',
+        '下一页：现代支持 →',
+        '下一页：居家准则 →',
+        '下一页：长期管理 →',
+        '回到首页 ↺'
       ];
 
       function scrollTopSafe() {
